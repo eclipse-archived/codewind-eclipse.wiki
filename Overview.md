@@ -92,7 +92,7 @@ These actions are supported outside of the view:
 - Eclipse doesn't include built-in debug support for node.js, so a wizard is included.
   - Allows the user to select a chrome based browser to use for debugging.
   - Provides the link to copy and paste into the browser to start the debug session.
-  - **Note:** The tools open the browser at the link as Chrome does not support this.
+  - **Note:** The tools cannot open the browser at the link as Chrome does not support this.
 **Remote**
 - For remote debugging, the debug launcher sets up a `kubectl` port forward before setting up the debug session.
 - For Java, the port forward process is added to the debug launch.
