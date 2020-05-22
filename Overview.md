@@ -26,8 +26,8 @@ A technical overview of the Codewind Eclipse IDE
 * **LocalConnection** represents a local connection.
 * **RemoteConnection** represents a remote connection and handles authorization.
 * **CodewindApplication** represents a project in Codewind.
-* **CodewindEclipseApplication** is an Eclipse specific function, such as launching a debug session.
-* **RemoteEclipseApplication** is an Eclipse specific function that is modified as needed for remote applications, such as setting up a port forward before launching a debug session.
+* **CodewindEclipseApplication** contains Eclipse specific function, such as launching a debug session.
+* **RemoteEclipseApplication** contains Eclipse specific function that is modified as needed for remote applications, such as setting up a port forward before launching a debug session.
 
 # Codewind Explorer view
 The main component of the UI is the Codewind Explorer view.
@@ -47,7 +47,7 @@ and disabled. For example, the Attach Debugger action is disabled if a debugger 
 These actions are supported outside of the view:
 - To create a new project, go to **File**>**New**>**Codewind Project**. A connection page is added to the beginning of the wizard if more than one connection is available to choose from.
 - Add an existing project by right-clicking the project and selecting **Codewind**>**Add Project**. Again, a connection page is added to the beginning of the wizard if needed.
-- Concerning the Explorer view:
+- Concerning top level actions:
   - In the Explorer view, you can't create a project unless there is a connection from which to access the action. Top level actions are available even when there is no connection, so by default they will install a local instance of Codewind if there are no connections. You are prompted before this happens.
   - Also in the Explorer view, actions are disabled if the connection is not active. For top level actions, if the connection you select for the project is not started (in a local instance) or not connected (in a remote instance), it starts or connects automatically before displaying the next page of the wizard.
 
@@ -70,7 +70,7 @@ These actions are supported outside of the view:
 # Updating the UI
 - When changes are received through socket events from Codewind, the UI is updated by calling the `UpdateHandler` and passing in the changed item, such as root, connection, or project.
 - The `UpdateHandler` manages directly updating the explorer view.
-- Add listeners to the `UpdateHandler` to notify them of updates to the Project Overview pages and Welcome page.
+- Add listeners to the `UpdateHandler` for other entities that need to be updated such as the Project Overview pages and the Welcome page.
 - All elements in the Codewind Explorer view have a Refresh action.
 
 # Project Logs
