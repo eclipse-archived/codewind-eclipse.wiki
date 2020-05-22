@@ -1,0 +1,1 @@
+Welcome to the `codewind-eclipse` wiki! If you want to learn more about the Codewind Eclipse IDE, you've come to the right place.
