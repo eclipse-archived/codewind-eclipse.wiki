@@ -61,10 +61,12 @@ JUnit Tests
 
 ### Setup for Remote:
  - Set the following system properties:
-    `-Dcwtest.connectionType=remote`
-    `-Dcwtest.remoteURL=<url>`
-    `-Dcwtest.remoteUser=<user>`
-    `-Dcwtest.remotePassword=<password>`
+```
+     -Dcwtest.connectionType=remote
+     -Dcwtest.remoteURL=<url>
+     -Dcwtest.remoteUser=<user>
+     -Dcwtest.remotePassword=<password>
+```
  - Have run with local kubernetes successfully but a remote cluster may require updating a lot of the timeouts
 
 ### Test Lists:
