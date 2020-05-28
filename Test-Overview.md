@@ -1,14 +1,14 @@
 JUnit Tests
 -----------
 
-**Plugin**:
+### Plugin:
    org.eclipse.codewind.test
 
-**Goal**:
+### Goal:
  - To test that the interface between the IDE and Codewind is working properly. It is not meant to cover full testing of the IDE.
  - For this reason not all project types are covered by the tests since for the most part the interaction between the IDE and Codewind does not change based on the project type.
 
-**Utilities**:
+### Utilities:
  - CodewindUtil:
     - Utilities to wait for build states and application states
     - Utilities to make sure the state does not change over a period of time (if auto build is disabled and a file is changed then the state should not change)
