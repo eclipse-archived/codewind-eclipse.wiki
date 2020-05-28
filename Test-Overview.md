@@ -67,7 +67,7 @@ JUnit Tests
      -Dcwtest.remoteUser=<user>
      -Dcwtest.remotePassword=<password>
 ```
- - Have run with local kubernetes successfully but a remote cluster may require updating a lot of the timeouts
+ - The tests have been run with local kubernetes successfully but a remote cluster may require updating a lot of the timeouts
 
 ### Test Lists:
  - **AllTests**: includes all of the test cases
