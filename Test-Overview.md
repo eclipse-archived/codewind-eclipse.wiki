@@ -61,13 +61,13 @@ JUnit Tests
 
 ### Setup for Remote:
  - Set the following system properties:
-    -Dcwtest.connectionType=remote
-    -Dcwtest.remoteURL=<url>
-    -Dcwtest.remoteUser=<user>
-    -Dcwtest.remotePassword=<password>
+    `-Dcwtest.connectionType=remote`
+    `-Dcwtest.remoteURL=<url>`
+    `-Dcwtest.remoteUser=<user>`
+    `-Dcwtest.remotePassword=<password>`
  - Have run with local kubernetes successfully but a remote cluster may require updating a lot of the timeouts
 
 ### Test Lists:
- - AllTests: includes all of the test cases
- - BuildVerificationTests: A subset of the tests that covers most of the interaction between the IDE and Codewind but runs fairly quickly. Local tests only.
+ - **AllTests**: includes all of the test cases
+ - **BuildVerificationTests**: A subset of the tests that covers most of the interaction between the IDE and Codewind but runs fairly quickly. Local tests only.
     
