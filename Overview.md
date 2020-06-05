@@ -39,8 +39,7 @@ The main component of the UI is the Codewind Explorer view.
 - All actions are added to the view dynamically using action providers.
 - Each object type in the view has its own action provider, such as **LocalConnectionActionProvider** and  **CodewindApplicationActionProvider**.
 - In general, if an action is not supported for a particular object, it is not shown. For example, the Restart in Debug Mode action is not shown for Go projects.
-- If an action is supported for a particular object, but it is not currently available, it is greyed out 
-and disabled. For example, the Attach Debugger action is disabled if a debugger is already attached.
+- If an action is supported for a particular object, but it is not currently available, it is disabled (greyed out). For example, the Attach Debugger action is disabled if a debugger is already attached.
 - **Important:** Because the actions are added dynamically, the decision to add an action or not must be fast. A REST API cannot be called to add an action.
 
 # Other actions
