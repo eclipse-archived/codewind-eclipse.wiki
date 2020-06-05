@@ -21,7 +21,7 @@ A technical overview of the Codewind Eclipse IDE
 
 # Codewind objects
 * **CodewindManager** is the root object that appears in the view. It also keeps track of the installation status of local Codewind.
-* **CodewindConnectionManager** keeps track of all of the connections to Codewind instances. It also takes care of restoring connections when Eclipse starts up.
+* **CodewindConnectionManager** keeps track of all of the connections to Codewind instances. It also takes care of restoring connections when Eclipse starts up. Connections do not get restored until the Codewind Explorer view is opened.
 * **CodewindConnection** represents a connection to a Codewind instance. It keeps track of the applications associated with the connection. It also makes REST API calls.
 * **LocalConnection** represents a local connection.
 * **RemoteConnection** represents a remote connection and handles authorization.
