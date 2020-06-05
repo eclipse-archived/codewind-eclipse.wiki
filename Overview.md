@@ -98,9 +98,9 @@ These actions are supported outside of the view:
 **Remote**
 - For remote debugging, the debug launcher sets up a `kubectl` port forward before setting up the debug session.
 - For Java, the port forward process is added to the debug launch.
-- For Node.js, the port forward is created as a separate launch.
-- If the user disconnects the Java debug session, the port forward is automatically terminated.
-- For Node.js, if the user ends the debug session in the browser, they will have to the Debug view in Eclipse and terminate the port forward manually.
+- For Node.js, if the built-in debugger is being used the port forward is added to the debug launch, otherwise it is created as a separate launch.
+- If the user disconnects the Java or built-in Node.js debug session, the port forward is automatically terminated.
+- For Node.js debug sessions in a Chrome-based browser, if the user ends the debug session in the browser, they will have to go to the Debug view in Eclipse and terminate the port forward manually.
 
 # Preferences
 A single preference page is available for Codewind. The page features some generic preferences:
