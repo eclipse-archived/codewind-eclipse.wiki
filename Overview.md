@@ -89,7 +89,8 @@ These actions are supported outside of the view:
 
 **Node.js**
 - Registered as a debug launcher with `CodewindCorePlugin` (`NodeJSDebugLauncher`)
-- Eclipse doesn't include built-in debug support for node.js, so a wizard is included.
+- Eclipse 2020-03 has a built-in node.js debugger. The code checks for its launch configuration type and if it is there uses the built-in debugger. There is also a preference the user can set to always use a Chrome-based browser for debugging node.js instead of the built-in debugger if desired.
+- For older Eclipse versions a wizard is included which assists the user in setting up a debug session in a Chrome-based browser.
   - Allows the user to select a chrome based browser to use for debugging.
   - Provides the link to copy and paste into the browser to start the debug session.
   - **Note:** The tools cannot open the browser at the link as Chrome does not support this.
