@@ -59,7 +59,7 @@ These actions are supported outside of the view:
 - The link action for the main Eclipse welcome page is `GetStartedAction`.
 
 # Project Overview page
-- The Codewind Explorer view has limited space. The Project Overview page is provided so users can see all of the relevant information about your project.
+- The Codewind Explorer view has limited space. The Project Overview page is provided so users can see all of the relevant information about their project.
 - This page is opened automatically when a project is created or added.
 - There is also an action on the project to open the overview page.
 - It was decided not to provide actions in multiple places so users can't make changes to a project from the overview page, only from the Codewind Explorer view using the menus.
